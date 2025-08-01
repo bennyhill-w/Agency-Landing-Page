@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sunnyside Agency</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@600&family=Fraunces:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <img src="./assets/logo.svg" alt="Scroll down arrow" class="logo" />
+        <button class="hamburger" aria-label="Toggle menu">
+      <img src="./assets/icon-hamburger.svg" alt="Menu icon" />
+    </button>
+        <ul class="nav-links">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">Projects</a></li>
+          <li><a href="#" class="contact-btn">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="elements">
+        <h2 class="hero-title">WE ARE CREATIVES</h2>
+        <img
+          src="./assets/icon-arrow-down.svg"
+          alt="Scroll down arrow"
+          class="arrow-down"
+        />
+      </div>
+    </section>
+
+    <!-- Transform Your Brand Section -->
+    <section class="section-transform">
+      <div class="text-content">
+        <h2>Transform your brand</h2>
+        <p>
+          We are a full-service creative agency specializing in helping brands
+          grow fast. Engage your clients through compelling visuals that do most
+          of the marketing for you.
+        </p>
+        <a href="#" class="learn-more">Learn more</a>
+      </div>
+
+      <div class="image-content">
+        <img
+          src="./assets/desktop/image-transform.jpg"
+          alt="Egg on yellow background"
+        />
+      </div>
+    </section>
+
+    <!-- Stand Out Section -->
+    <section class="section-standout">
+      <div class="image-content">
+        <img src="./assets/desktop/image-stand-out.jpg" alt="Pink cup" />
+      </div>
+
+      <div class="text-content">
+        <h2>Stand out to the right audience</h2>
+        <p>
+          Using a collaborative formula of designers, researchers,
+          photographers, videographers, and copywriters, we'll build and extend
+          your brand in digital places.
+        </p>
+        <a href="#" class="learn-more standout-link">Learn more</a>
+      </div>
+    </section>
+
+    <!-- Graphic Design & Photography Section -->
+    <section class="bottom-tiles">
+      <div class="tile graphic-design">
+        <h2>Graphic Design</h2>
+        <p>
+          Great design makes you memorable. We deliver<br />
+          artwork that underscores your brand message <br>and captures potential
+          clients’ attention.
+        </p>
+      </div>
+
+      <div class="tile photography">
+        <h2>Photography</h2>
+        <p>
+          Increase your credibility by getting the most<br> stunning, high-quality
+          photos that improve your <br>business image.
+        </p>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+<section class="testimonials">
+  <h2 class="testimonials-heading">Client testimonials</h2>
+
+  <div class="testimonial-cards">
+    <div class="testimonial">
+      <img src="./assets/image-emily.jpg" alt="Emily" class="testimonial-img" />
+      <p class="testimonial-text">
+        We put our trust in Sunnyside and they delivered, making sure our needs were met  and deadlines were always hit.
+      </p>
+      <h3 class="testimonial-name">Emily R.</h3>
+      <p class="testimonial-title">Marketing Director</p>
+    </div>
+
+    <div class="testimonial">
+      <img src="./assets/image-thomas.jpg" alt="Thomas" class="testimonial-img" />
+      <p class="testimonial-text">
+        Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying and enjoyable experience.
+      </p>
+      <h3 class="testimonial-name">Thomas S.</h3>
+      <p class="testimonial-title">Chief Operating Officer</p>
+    </div>
+
+    <div class="testimonial">
+      <img src="./assets/image-jennie.jpg" alt="Jennie" class="testimonial-img" />
+      <p class="testimonial-text">
+        Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!
+      </p>
+      <h3 class="testimonial-name">Jennie F.</h3>
+      <p class="testimonial-title">Business Owner</p>
+    </div>
+  </div>
+</section>
+
+<section class="image-gallery">
+  <img src="./assets/desktop/image-gallery-milkbottles.jpg" alt="Milk bottles" />
+  <img src="./assets/desktop/image-gallery-orange.jpg" alt="Orange on a plate" />
+  <img src="./assets/desktop/image-gallery-cone.jpg" alt="Ice cream cone" />
+  <img src="./assets/desktop/image-gallery-sugarcubes.jpg" alt="Sugar cubes" />
+</section>
+
+<footer class="footer">
+  <img src="./assets/logo.svg" alt="Sunnyside logo" class="footer-logo" />
+
+  <ul class="footer-nav">
+    <li><a href="#">About</a></li>
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Projects</a></li>
+  </ul>
+
+  <div class="footer-socials">
+    <a href="#"><img src="./assets/icon-facebook.svg" alt="Facebook" /></a>
+    <a href="#"><img src="./assets/icon-instagram.svg" alt="Instagram" /></a>
+    <a href="#"><img src="./assets/icon-twitter.svg" alt="Twitter" /></a>
+    <a href="#"><img src="./assets/icon-pinterest.svg" alt="Pinterest" /></a>
+  </div>
+</footer>
+
+  </body>
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+  });
+</script>
+
+</html>
